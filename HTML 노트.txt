@@ -1,0 +1,39 @@
+<h1></h1> Heading
+<u></u> underline
+<strong></strong> 글자 진하게
+<p></p>- 단락구분
+<br>- 단순 줄바꾸기
+<p style="margine-top:45px;"> css 문법
+<img src="coding.jpg" width="100%">
+          속성  
+*unsplash.com 사이트 : 이미지 사이트
+
+<ul><ol>차이
+ol: Ordered List 넘버링!!
+ul: Unordered List
+
+<table border="">
+  <tr>
+   <tb> 1 </tb>
+   <tb>good</tb>   표만들기
+   </tr>
+</table>
+
+<title></title> 웹페이지 제목- 책 표지다!
+ 
+??<meta charset="utf-8"> utf 8 로읽어라
+charset (character set) 문자규칙
+
+본문은 <body></body>로 묶기로 사람끼리의 약속 
+본문을 설명하는 태그는 <head></head> 로 묶기로 약속
+최고위층 태그 <html></html>
+
+예시
+
+<!doctype html>
+<html>
+  <head>
+  </head>
+  <body>
+  </body>
+</html>
